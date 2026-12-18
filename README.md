@@ -4,7 +4,7 @@ Sample release of the Saudi heritage pattern dataset developed for **Sarmad**, a
 
 ## About the dataset
 
-The full dataset contains [N] heritage pattern images covering six regional traditions: Najdi, Asiri, Sadu, Hijazi, Hasawi, and Eastern. The patterns were assembled through three complementary methods: generation with text-to-image models, curation of existing pattern designs followed by vectorization, and generation with a Stable Diffusion model fine-tuned with LoRA on Saudi heritage patterns. All patterns were filtered for geometric clarity, square layout, and resolution, and are provided as SVG and/or 512 × 512 PNG images.
+The full dataset contains 600 heritage pattern images covering six regional traditions: Najdi, Asiri, Sadu, Hijazi, Hasawi, and Eastern. The patterns were assembled through three complementary methods: generation with text-to-image models, curation of existing pattern designs followed by vectorization, and generation with a Stable Diffusion model fine-tuned with LoRA on Saudi heritage patterns. All patterns were filtered for geometric clarity, square layout, and resolution, and are provided as SVG and/or 512 × 512 PNG images.
 
 Each pattern is annotated with the following fields:
 
