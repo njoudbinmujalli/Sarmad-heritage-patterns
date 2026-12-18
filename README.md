@@ -58,7 +58,7 @@ The sample patterns and metadata in this repository are released under the [Crea
 If you use these patterns, please cite:
 
 ```
-[Citation will be added after publication]
+Citation will be added after publication
 ```
 
 ## Authors
