@@ -21,7 +21,7 @@ Each pattern is annotated with the following fields:
 
 ## Contents of this repository
 
-This repository contains a representative subset of [n] patterns.
+This repository contains a representative subset of 21 patterns.
 
 ```
 samples/
@@ -37,12 +37,13 @@ metadata/
 
 | Region | Samples |
 |---|---|
-| Najdi | [ ] |
-| Asiri | [ ] |
-| Sadu | [ ] |
-| Hijazi | [ ] |
-| Hasawi | [ ] |
-| Eastern | [ ] |
+| Najdi | 5 |
+| Asiri | 4 |
+| Sadu | 6 |
+| Hijazi | 3 |
+| Hasawi | 2 |
+| Eastern | 1 |
+| **Total** | **21** |
 
 ## Access to the full dataset
 
