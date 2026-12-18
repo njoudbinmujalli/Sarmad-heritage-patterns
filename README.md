@@ -1,2 +1,66 @@
-# Sarmad-heritage-patterns
-Sample dataset of curated Saudi heritage architectural patterns (Najdi, Asiri, Sadu, Hijazi, Hasawi, Eastern) from the Sarmad framework for culturally-constrained facade retrofitting.
+# Sarmad Heritage Patterns
+
+Sample release of the Saudi heritage pattern dataset developed for **Sarmad**, a multimodal control-guided diffusion framework for culturally aware Saudi heritage facade retrofitting.
+
+## About the dataset
+
+The full dataset contains [N] heritage pattern images covering six regional traditions: Najdi, Asiri, Sadu, Hijazi, Hasawi, and Eastern. The patterns were assembled through three complementary methods: generation with text-to-image models, curation of existing pattern designs followed by vectorization, and generation with a Stable Diffusion model fine-tuned with LoRA on Saudi heritage patterns. All patterns were filtered for geometric clarity, square layout, and resolution, and are provided as SVG and/or 512 × 512 PNG images.
+
+Each pattern is annotated with the following fields:
+
+| Field | Description |
+|---|---|
+| Image Name | File name of the pattern |
+| Region | Regional tradition (Najdi, Asiri, Sadu, Hijazi, Hasawi, Eastern) |
+| Color Palette | Main colors of the pattern |
+| Motif Type | Dominant motif (for example diamonds, triangles, lines, grid) |
+| Motif Density | Low, medium, or high |
+| Complexity Level | Simple, medium, or high |
+| Symmetry & Repetition | Symmetry type and degree of repetition |
+| Description | Short free-text description |
+
+## Contents of this repository
+
+This repository contains a representative subset of [n] patterns.
+
+```
+samples/
+├── Najdi/
+├── Asiri/
+├── Sadu/
+├── Hijazi/
+├── Hasawi/
+└── Eastern/
+metadata/
+└── samples.csv      annotations of the sample patterns
+```
+
+| Region | Samples |
+|---|---|
+| Najdi | [ ] |
+| Asiri | [ ] |
+| Sadu | [ ] |
+| Hijazi | [ ] |
+| Hasawi | [ ] |
+| Eastern | [ ] |
+
+## Access to the full dataset
+
+The complete dataset is available from the corresponding author upon reasonable request: [Name], [email].
+
+## License
+
+The sample patterns and metadata in this repository are released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The license applies to the files in this repository only.
+
+## Citation
+
+If you use these patterns, please cite:
+
+```
+[Citation will be added after publication]
+```
+
+## Authors
+
+[Author names and affiliations]
+Princess Nourah bint Abdulrahman University, Riyadh, Saudi Arabia
