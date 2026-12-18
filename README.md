@@ -47,7 +47,7 @@ metadata/
 
 ## Access to the full dataset
 
-The complete dataset is available from the corresponding author upon reasonable request: [Name], [email].
+The complete dataset is available from the authors upon reasonable request (contact details below).
 
 ## License
 
@@ -63,5 +63,11 @@ If you use these patterns, please cite:
 
 ## Authors
 
-[Author names and affiliations]
+- Njoud Bin Mujalli (njouddfaah@gmail.com)
+- Areen Alsemari (areenalsemari@gmail.com)
+- Shahad Albuwardi (shahadbawardi22@gmail.com)
+- Sara Althobaiti (saaar8@gmail.com)
+- Nuha Aldausari (NNALDousari@pnu.edu.sa)
+
 Princess Nourah bint Abdulrahman University, Riyadh, Saudi Arabia
+
